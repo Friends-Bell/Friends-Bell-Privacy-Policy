@@ -1,6 +1,6 @@
 # Privacy Policy for Friends Bell
 
-**Effective Date:** 2026-10-29
+**Effective Date:** 2026-12-06
 
 ## 1. Introduction
 
@@ -27,8 +27,9 @@ By using Friends Bell, you agree to the handling of information described in thi
 | App installation identifiers | | ✅ Yes, Google Firebase, for analytics and crash reporting |
 | Approximate location (country or city, derived from IP address) | | ✅ Yes, Google Firebase, for analytics |
 | Pro purchase events (product, price) | | ✅ Yes, Google Firebase, for analytics |
+| Your Pro purchases (product, purchase token, dates) and a random app user ID | | ✅ Yes, RevenueCat, to confirm and restore your Pro access (Section 6) |
 
-Our service providers are **Google Firebase** and, for WhatsApp sign-in only, **Meta** (the WhatsApp Business Cloud API). They process this information on our behalf. Without an account, nothing in the "Only with an account" rows leaves your device. The App shows no ads and does not use the Android Advertising ID.
+Our service providers are **Google Firebase**, **RevenueCat** (for Pro purchases) and, for WhatsApp sign-in only, **Meta** (the WhatsApp Business Cloud API). They process this information on our behalf. Without an account, nothing in the "Only with an account" rows leaves your device. The App shows no ads and does not use the Android Advertising ID.
 
 ---
 
@@ -113,7 +114,9 @@ Google's own privacy information is available at [https://firebase.google.com/su
 
 ## 6. Purchases
 
-Payments are handled entirely by **Google Play**. We never see or store your payment details. The App checks the purchase receipt that Google Play returns on your device and stores your Pro status locally, encrypted.
+Payments are handled entirely by **Google Play**. We never see or store your payment details.
+
+To confirm your purchase and keep your Pro access, the App uses **RevenueCat** as our service provider. RevenueCat receives the purchase details Google Play returns (product, purchase token, purchase and renewal dates, price and currency), a random app user ID created on your device, and basic device details (app version, Android version, country and language). This ID is not linked to your name, phone number or Friends Bell account. Android may back up the ID with your Google account so that Pro can come back after a reinstall. RevenueCat also hears from Google Play when a subscription renews, is cancelled or is refunded. Your Pro status is stored on your device so the App works offline. See RevenueCat's privacy policy at https://www.revenuecat.com/privacy.
 
 ---
 
@@ -151,7 +154,7 @@ Friends Bell is **not directed to children under 13**. We do not knowingly colle
 
 ## 10. Security
 
-Information sent to our service providers is encrypted in transit. Your Friends Bell data stays in the App's private storage, which other apps cannot read, and your Pro status is stored encrypted. Account data is protected by access rules: only you can read your private settings and your nudges, and other users can see only your display name and avatar color. The copy of your number that lets friends find you is a keyed hash, made with a secret key that is kept separately. No method of electronic storage or transmission is completely secure, but we use commercially reasonable measures to protect your information.
+Information sent to our service providers is encrypted in transit. Your Friends Bell data, including your Pro status, stays in the App's private storage, which other apps cannot read. Account data is protected by access rules: only you can read your private settings and your nudges, and other users can see only your display name and avatar color. The copy of your number that lets friends find you is a keyed hash, made with a secret key that is kept separately. No method of electronic storage or transmission is completely secure, but we use commercially reasonable measures to protect your information.
 
 ---
 
