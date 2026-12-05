@@ -1,6 +1,6 @@
 # Privacy Policy for Friends Bell
 
-**Effective Date:** YYYY-MM-DD
+**Effective Date:** 2026-12-06
 
 ## 1. Introduction
 
