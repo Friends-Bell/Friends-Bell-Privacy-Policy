@@ -143,6 +143,7 @@ To confirm your purchase and keep your Pro access, the App uses **RevenueCat** a
 |---|---|
 | Contacts (all, or only those you choose) | Show your contacts as cards, groups and reminders (on your device, see Section 3). With an account, and only if you allow it, find friends who use Friends Bell (Section 4). |
 | Notifications | Deliver your reminders and, with an account, your nudges. |
+| Alarms (iOS 26 or later, optional) | Ring a quick reminder as an alarm at the exact time you set. Without it, the reminder appears as a normal notification. |
 
 The App does not request access to your call log, SMS, location, camera or microphone.
 
