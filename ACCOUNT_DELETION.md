@@ -1,6 +1,6 @@
 # Delete Your Friends Bell Account
 
-**Last updated:** 2026-10-29
+**Last updated:** 2026-12-24
 
 This page explains how to delete your **Friends Bell** account and the data linked to it. Friends Bell is built by **Blink22**.
 
@@ -48,9 +48,9 @@ Once your account is deleted, friends can no longer find you or nudge you, and t
 
 Your contacts, groups, reminders, quick reminders, notes, history and preferences were never uploaded, so deleting your account doesn't touch them. You can keep using Friends Bell without an account.
 
-To remove them as well, uninstall the App or clear its storage (Android Settings → Apps → Friends Bell → Storage → Clear storage).
+To remove them as well, uninstall the App. On Android you can also clear its storage (Android Settings → Apps → Friends Bell → Storage → Clear storage).
 
-**Friends Bell Pro** belongs to your Google Play account, not your Friends Bell account. Deleting your account doesn't cancel a subscription; manage it in Google Play.
+**Friends Bell Pro** belongs to your Google Play account or your Apple Account, not your Friends Bell account. Deleting your account doesn't cancel a subscription. Manage it in Google Play, or on iPhone in Settings → your name → Subscriptions.
 
 ---
 
